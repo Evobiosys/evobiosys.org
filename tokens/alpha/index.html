@@ -1,0 +1,45 @@
+---
+layout: default
+title: Alpha tier models
+description: >-
+  Private-reasoning models for the alpha tier: model, host, price per 1M tokens
+  and privacy notes, checked 2026-12-20, plus provider quotes checked word for word.
+permalink: /tokens/alpha/
+---
+{% assign d = site.data.tokens_alpha %}
+<header class="page-header">
+  <p class="breadcrumb"><a href="/">Home</a> &rsaquo; <a href="/tokens/">Tokens</a> &rsaquo; Alpha</p>
+  <h1>Alpha tier models</h1>
+  <p class="lead">Models for private reasoning, with host, price and privacy notes. Prices per 1M tokens (input/output), checked {{ d.checked }}.</p>
+</header>
+
+<section>
+  <div class="container">
+    <h2 class="section-title">Tiers</h2>
+    {% for t in d.tiers %}{% assign v = t[1] %}
+    <div class="principle-card">
+      <h3>{{ t[0] }}: {{ v.role }}</h3>
+      <p><strong>Model:</strong> {{ v.model }}</p>
+      <p><strong>Host and price:</strong> {{ v.route }}</p>
+      {% if v.aa_index %}<p><strong>Artificial Analysis index:</strong> {{ v.aa_index }}</p>{% endif %}
+      {% if v.bench %}<p><strong>Benchmarks:</strong> {{ v.bench }}</p>{% endif %}
+      {% if v.eu_fallback %}<p><strong>EU fallback:</strong> {{ v.eu_fallback }}</p>{% endif %}
+      {% if v.alt %}<p><strong>Alternative:</strong> {{ v.alt }}</p>{% endif %}
+      <p><strong>Privacy and status:</strong> {{ v.status }}</p>
+    </div>
+    {% endfor %}
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <h2 class="section-title">Tier-1 provider quotes</h2>
+    <p>Each quote was copied by an AI agent and checked word for word against the provider's live page by a script. The link opens the page with the sentence highlighted.</p>
+    <p><small>Criteria: a = no retention, b = no training, c = EU/CH hosting, d = not US-owned, e = TEE or end-to-end encryption.</small></p>
+    <ul>
+      {% for q in d.tier1_quotes %}
+      <li><strong>{{ q.provider }}</strong> ({{ q.crit }}): <a href="{{ q.link }}" style="text-decoration:underline">&ldquo;{{ q.quote }}&rdquo;</a></li>
+      {% endfor %}
+    </ul>
+  </div>
+</section>
