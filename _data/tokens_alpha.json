@@ -1,0 +1,156 @@
+{
+ "_note": "Alpha tier (1b private-reasoning models), prices per 1M tokens in/out, checked 2026-12-20. Source: privatokens tiers_alpha.json. Tier-1 quotes: verbatim from provider pages, verified by exact string match.",
+ "checked": "2026-12-20",
+ "tiers": {
+  "fp": {
+   "role": "Fable-like, normal reasoning",
+   "model": "Kimi-K3.1-Pro",
+   "route": "US TEE (Tinfoil USD 4/20, NEAR USD 2/10, RedPill USD 2/10)",
+   "aa_index": 43,
+   "eu_fallback": "Infomaniak Kimi-K2.6 (older, unscored)",
+   "status": "US-HQ, CLOUD Act open; Jakob accepts expensive"
+  },
+  "fcode": {
+   "role": "Fable-like, code",
+   "model": "GLM-5.3",
+   "route": "Privatemode EU TEE EUR 1.55/5.74",
+   "bench": "Terminal-Bench 2.1 88.2, HLE 62.5 w/tools (vendor card, unverified vs other benches)",
+   "status": "candidate, GLM-5.3 raw scores thin"
+  },
+  "opp": {
+   "role": "Opus-like, Jakob's daily driver",
+   "model": "DeepSeek-V4.1-Flash-1214 (Preview)",
+   "route": "Privatemode EU TEE EUR 0.20/0.80 (cached 0.01)",
+   "aa_index": 38,
+   "status": "chosen; Infomaniak does not list DeepSeek"
+  },
+  "sp": {
+   "role": "Sonnet-like, also first resale base",
+   "model": "GLM-5.3-Flash",
+   "route": "Infomaniak CH CHF 0.10/0.40",
+   "aa_index": 26,
+   "status": "chosen; backup Hetzner EUR 0.10/0.40, Privatemode TEE EUR 0.20/0.65"
+  },
+  "hp": {
+   "role": "Haiku-like, fast cheap",
+   "model": "Qwen4-35B-A3B (~100 tok/s, AA 24)",
+   "route": "Hetzner EUR 0.055/0.33 (written no-store); TEE: RedPill USD 0.06/0.36",
+   "alt": "gpt-oss-120b on Privatemode EUR 0.20/0.65 (TEE, EU); Qwen Flash is deprecated (shutdown 2027-03-01)",
+   "status": "proposed"
+  }
+ },
+ "tier1_quotes": [
+  {
+   "provider": "Regolo",
+   "crit": "a",
+   "quote": "Your data is never stored or reused",
+   "url": "https://regolo.ai",
+   "link": "https://regolo.ai#:~:text=Your%20data%20is%20never%20stored%20or"
+  },
+  {
+   "provider": "Regolo",
+   "crit": "c",
+   "quote": "Zero Data Retention in EU Data Center",
+   "url": "https://regolo.ai",
+   "link": "https://regolo.ai#:~:text=Zero%20Data%20Retention%20in%20EU%20Data"
+  },
+  {
+   "provider": "Privatemode",
+   "crit": "e",
+   "quote": "Privatemode encrypts your data before it leaves your device and keeps it protected even during AI processing",
+   "url": "https://privatemode.ai",
+   "link": "https://privatemode.ai#:~:text=Privatemode%20encrypts%20your%20data%20before%20it,even%20during%20AI%20processing"
+  },
+  {
+   "provider": "Privatemode",
+   "crit": "c",
+   "quote": "Hosted in the EU",
+   "url": "https://privatemode.ai",
+   "link": "https://privatemode.ai#:~:text=Hosted%20in%20the%20EU"
+  },
+  {
+   "provider": "Berget",
+   "crit": "a,b",
+   "quote": "Berget AI never stores the content of your prompts or generated output, and never trains on your data",
+   "url": "https://berget.ai",
+   "link": "https://berget.ai#:~:text=Berget%20AI%20never%20stores%20the%20content,trains%20on%20your%20data"
+  },
+  {
+   "provider": "Berget",
+   "crit": "c",
+   "quote": "Data stays in the EU",
+   "url": "https://berget.ai",
+   "link": "https://berget.ai#:~:text=Data%20stays%20in%20the%20EU"
+  },
+  {
+   "provider": "Berget",
+   "crit": "d",
+   "quote": "EU-only infrastructure, no US entity involvement",
+   "url": "https://berget.ai",
+   "link": "https://berget.ai#:~:text=EU-only%20infrastructure%2C%20no%20US%20entity%20involvement"
+  },
+  {
+   "provider": "GreenPT",
+   "crit": "b",
+   "quote": "Your prompts, files and answers are not used to train any model",
+   "url": "https://greenpt.ai",
+   "link": "https://greenpt.ai#:~:text=Your%20prompts%2C%20files%20and%20answers%20are,to%20train%20any%20model"
+  },
+  {
+   "provider": "GreenPT",
+   "crit": "c",
+   "quote": "is processed by GreenPT and a short list of processors, all in the EU",
+   "url": "https://greenpt.ai",
+   "link": "https://greenpt.ai#:~:text=is%20processed%20by%20GreenPT%20and%20a,all%20in%20the%20EU"
+  },
+  {
+   "provider": "Cortecs",
+   "crit": "a,b",
+   "quote": "Cortecs never stores your prompts or uses them for model training",
+   "url": "https://cortecs.ai",
+   "link": "https://cortecs.ai#:~:text=Cortecs%20never%20stores%20your%20prompts%20or,them%20for%20model%20training"
+  },
+  {
+   "provider": "Cortecs",
+   "crit": "a",
+   "quote": "deleted immediately after the request is finished",
+   "url": "https://cortecs.ai",
+   "link": "https://cortecs.ai#:~:text=deleted%20immediately%20after%20the%20request%20is"
+  },
+  {
+   "provider": "Langdock",
+   "crit": "b",
+   "quote": "Customer data is never used to train or improve AI models",
+   "url": "https://langdock.com",
+   "link": "https://langdock.com#:~:text=Customer%20data%20is%20never%20used%20to,or%20improve%20AI%20models"
+  },
+  {
+   "provider": "Langdock",
+   "crit": "c",
+   "quote": "the application and most models can be hosted in the EU",
+   "url": "https://langdock.com",
+   "link": "https://langdock.com#:~:text=the%20application%20and%20most%20models%20can,hosted%20in%20the%20EU"
+  },
+  {
+   "provider": "Infomaniak",
+   "crit": "a,b",
+   "quote": "neither recorded nor used to train models",
+   "url": "https://www.infomaniak.com/en/hosting/ai-services",
+   "link": "https://www.infomaniak.com/en/hosting/ai-services#:~:text=neither%20recorded%20nor%20used%20to%20train"
+  },
+  {
+   "provider": "Infomaniak",
+   "crit": "c,d",
+   "quote": "no dependence on foreign players",
+   "url": "https://www.infomaniak.com/en/hosting/ai-services",
+   "link": "https://www.infomaniak.com/en/hosting/ai-services#:~:text=no%20dependence%20on%20foreign%20players"
+  },
+  {
+   "provider": "Mistral",
+   "crit": "b",
+   "quote": "Opt-out available",
+   "url": "https://mistral.ai/pricing",
+   "link": "https://mistral.ai/pricing#:~:text=Opt-out%20available"
+  }
+ ]
+}
